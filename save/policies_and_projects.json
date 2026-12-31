@@ -1,0 +1,30 @@
+{
+  "schema_note": "追踪所有政令、财税改革、军制编练、科技/农政项目与查办大案。阶段固定为：筹备立项(0-25) / 局部试点(25-55) / 建制推广(55-85) / 制度定型(85-100)。",
+  "active_items": [
+    {
+      "id": "proj_legacy_palace",
+      "name": "天启朝三殿大工（皇极/中极/建极殿）余账清核",
+      "category": "财政审计",
+      "stage": "筹备立项",
+      "progress": 10,
+      "lead_official": "暂缺（原由工部及阉党太监经手）",
+      "budget_allocated_wan": 0,
+      "expected_effect": "查明三大殿营造虚报贪墨实数，追缴回扣银两，亦可作为打击阉党外廷爪牙之切口。",
+      "resistance": "极高（工部与内廷经手官宦多属魏党，正暗中销毁账册）",
+      "notes": "天启七年八月三大殿方告峻，实花数百万两，烂账极多。"
+    },
+    {
+      "id": "proj_ningjin_fort",
+      "name": "宁锦防线残城修缮与红夷大炮补铸",
+      "category": "军事工程",
+      "stage": "局部试点",
+      "progress": 35,
+      "lead_official": "辽东督师 王之臣（消极怠工）",
+      "budget_allocated_wan": 15,
+      "expected_effect": "修复宁锦大战损毁城垛、补充火药铅弹与西洋重炮，稳固辽东屏障。",
+      "resistance": "中（缺银缺铁，且督师王之臣与原袁崇焕旧部互相掣肘）",
+      "notes": "若更换得力主帅并足额拨付粮械，进度可大幅提速。"
+    }
+  ],
+  "completed_or_abandoned": []
+}

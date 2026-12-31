@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "game_title": "大明崇祯：挽天倾",
+    "framework_version": "1.0.0",
+    "turn": 0,
+    "mode": "crisis_realtime",
+    "time_unit": "日",
+    "last_updated_summary": "初始开局：天启七年八月二十四日，信王朱由检即皇帝位于皇极殿，初掌大宝。"
+  },
+  "date": {
+    "era_name": "天启",
+    "year": 7,
+    "month": 8,
+    "day": 24,
+    "gregorian": "1627-10-02",
+    "season": "仲秋",
+    "weather": "京师秋寒微霜，北风萧瑟"
+  },
+  "emperor": {
+    "name": "朱由检",
+    "era_planned": "崇祯",
+    "age": 17,
+    "energy": 85,
+    "authority": 32,
+    "prestige": 55,
+    "health": "康健，初入大内警觉未安寝",
+    "location": "紫禁城·乾清宫西暖阁",
+    "personal_guards": "仅信王府旧随侍王承恩等数人贴身，宫禁宿卫仍受魏党掣肘"
+  },
+  "treasury_visible": {
+    "taicang_silver_wan": 38.5,
+    "taicang_reliability": "极低",
+    "neitang_silver_wan": 112.0,
+    "neitang_reliability": "偏低",
+    "annual_revenue_nominal_wan": 440.0,
+    "annual_expenditure_nominal_wan": 620.0,
+    "military_arrears_visible_wan": 260.0,
+    "capital_rice_price_tael": 1.15,
+    "shaanxi_rice_price_tael": 2.1,
+    "notes": "太仓账目由户部与阉党官员经手，尚未经新君亲信核查；内帑仅初步清点大库。"
+  },
+  "empire_indicators": {
+    "stability": 44,
+    "court_harmony": 22,
+    "military_readiness": 38,
+    "intelligence_network": 18
+  },
+  "pending_memorials": [
+    {
+      "id": "mem_001",
+      "from": "司礼监秉笔太监兼提督东厂 魏忠贤",
+      "title": "乞辞东厂印务疏",
+      "summary": "魏忠贤以“先帝宾天、老臣哀痛疾作”为由，乞辞提督东厂之职并归私第养病。实为试探新君态度。",
+      "urgency": "极高"
+    },
+    {
+      "id": "mem_002",
+      "from": "辽东督师 王之臣 / 宁远前线塘报",
+      "title": "催请宁锦秋防军饷及冬衣疏",
+      "summary": "称关宁将士经宁锦大战后疲敝不堪，已欠饷逾三月，入秋寒重，冬衣布匹未至，恳请户部速拨急饷四十万两。",
+      "urgency": "高"
+    },
+    {
+      "id": "mem_003",
+      "from": "陕西巡抚 胡廷宴",
+      "title": "陕西仲秋地方平安及催征辽饷报",
+      "summary": "轻描淡写称延安、澄城夏秋略旱，前白水刁民王二抗粮已遣官驱散，现正严督各府州县催征辽饷，以济军需。",
+      "urgency": "中"
+    }
+  ],
+  "active_crises": [
+    {
+      "id": "crisis_wei_faction",
+      "name": "阉党权倾朝野与宫禁危局",
+      "visible_to_player": true,
+      "severity": "致命",
+      "status": "试探对峙中",
+      "countdown_desc": "魏忠贤与客氏、崔呈秀、田尔耕正密切观察新君一举一动，若举措失当可能引发宫变或挟制"
+    },
+    {
+      "id": "crisis_ningyuan_mutiny",
+      "name": "关宁军欠饷哗变隐患",
+      "visible_to_player": true,
+      "severity": "高",
+      "status": "潜伏酝酿",
+      "countdown_desc": "若入冬前仍无实饷与冬衣安抚，关宁前线恐生兵变"
+    },
+    {
+      "id": "crisis_shaanxi_drought",
+      "name": "陕北特大旱灾与流民之火",
+      "visible_to_player": false,
+      "severity": "致命",
+      "status": "被地方官刻意隐瞒",
+      "countdown_desc": "预计崇祯元年春夏若无跨省调粮与免税赈济，陕北将全面爆发大规模流寇起义"
+    },
+    {
+      "id": "crisis_later_jin",
+      "name": "后金皇太极整军窥关",
+      "visible_to_player": true,
+      "severity": "极高",
+      "status": "蓄势备战",
+      "countdown_desc": "后金刚服朝鲜，正收拢蒙古诸部、囤积军需，随时谋划入寇大明"
+    }
+  ]
+}

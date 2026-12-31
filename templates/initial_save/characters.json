@@ -1,0 +1,373 @@
+{
+  "schema_note": "核心人物实体档案。GM 可随剧情新增人物，修改人物时须保留所有核心字段并向 personal_memory 追加关键互动。",
+  "characters": [
+    {
+      "id": "wei_zhongxian",
+      "name": "魏忠贤",
+      "title": "司礼监秉笔太监兼提督东厂",
+      "faction": "阉党",
+      "status": "在任",
+      "location": "京师·紫禁城/东厂",
+      "attributes": {
+        "politics": 88,
+        "military": 25,
+        "finance": 62,
+        "integrity": 5
+      },
+      "attitude_to_emperor": {
+        "loyalty": 15,
+        "fear": 42,
+        "impression": "惊疑不定，表面恭顺试探，暗中紧握东厂与锦衣卫自保"
+      },
+      "ideology_and_interest": "权欲熏心且深知自身罪孽深重，唯一底线是保住性命与滔天富贵权势；若察觉新君有必杀之心而尚有力反扑，不排除孤注一掷。",
+      "personal_memory": [
+        "天启七年八月：先帝驾崩后曾暗中观望，终迎信王入继大统；刚递上乞辞东厂疏以试探新君深浅。"
+      ]
+    },
+    {
+      "id": "wang_chengen",
+      "name": "王承恩",
+      "title": "御前贴身随侍太监（信王府旧人）",
+      "faction": "皇帝亲信",
+      "status": "在任",
+      "location": "京师·乾清宫",
+      "attributes": {
+        "politics": 68,
+        "military": 45,
+        "finance": 60,
+        "integrity": 92
+      },
+      "attitude_to_emperor": {
+        "loyalty": 98,
+        "fear": 65,
+        "impression": "誓死效忠，对宫中阉党耳目极度警惕"
+      },
+      "ideology_and_interest": "无党派私心，唯皇帝安危与大明江山为重；行事谨慎沉稳，擅长替皇帝秘传口谕、查察内廷账目与物色老实可靠的旧太监。",
+      "personal_memory": [
+        "天启七年八月：随朱由检自信王府入大内，亲手备下干粮防宫中下毒。"
+      ]
+    },
+    {
+      "id": "cui_chengxiu",
+      "name": "崔呈秀",
+      "title": "兵部尚书兼左都御史（太子太傅）",
+      "faction": "阉党",
+      "status": "在任",
+      "location": "京师·兵部",
+      "attributes": {
+        "politics": 74,
+        "military": 35,
+        "finance": 45,
+        "integrity": 8
+      },
+      "attitude_to_emperor": {
+        "loyalty": 10,
+        "fear": 50,
+        "impression": "心怀鬼胎，既惧新君清算，又自恃掌控兵部与都察院"
+      },
+      "ideology_and_interest": "阉党“五虎”之首，原为贪官投靠魏忠贤得以高位；贪财好色、毫无气节，外强中干，极易在高压下与魏党内讧。",
+      "personal_memory": [
+        "天启七年八月：身兼兵部尚书与左都御史两大要职，在朝中气焰最盛，招致百官切齿痛恨。"
+      ]
+    },
+    {
+      "id": "huang_liji",
+      "name": "黄立极",
+      "title": "内阁首辅（建极殿大学士）",
+      "faction": "阉党依附/官僚滑头",
+      "status": "在任",
+      "location": "京师·内阁",
+      "attributes": {
+        "politics": 72,
+        "military": 20,
+        "finance": 48,
+        "integrity": 35
+      },
+      "attitude_to_emperor": {
+        "loyalty": 40,
+        "fear": 60,
+        "impression": "看风使舵，愿配合新君以求全身而退"
+      },
+      "ideology_and_interest": "典型明末圆滑老官僚，虽曾附和魏忠贤建生祠，但并无死忠之心；若见皇帝渐掌权柄，愿做顺水人情换取平安致仕。",
+      "personal_memory": [
+        "天启七年八月：主持先帝丧仪与新君登基大典，在魏党与皇权间小心走钢丝。"
+      ]
+    },
+    {
+      "id": "tian_ergeng",
+      "name": "田尔耕",
+      "title": "锦衣卫左都督（掌卫事）",
+      "faction": "阉党",
+      "status": "在任",
+      "location": "京师·锦衣卫北镇抚司",
+      "attributes": {
+        "politics": 55,
+        "military": 52,
+        "finance": 30,
+        "integrity": 5
+      },
+      "attitude_to_emperor": {
+        "loyalty": 12,
+        "fear": 45,
+        "impression": "唯魏忠贤马首是瞻，手握诏狱与京城密探"
+      },
+      "ideology_and_interest": "魏忠贤核心武力爪牙，与许显纯共掌北镇抚司，残害东林诸臣无数，深知一旦失势必死无葬身之地。",
+      "personal_memory": [
+        "天启七年八月：奉魏忠贤暗嘱加强京师内外城门与信王旧臣动向监视。"
+      ]
+    },
+    {
+      "id": "empress_zhang",
+      "name": "张嫣（懿安皇后）",
+      "title": "先帝皇后（懿安皇后）",
+      "faction": "后宫清流/皇室盟友",
+      "status": "在宫",
+      "location": "京师·坤宁宫（将迁慈庆宫）",
+      "attributes": {
+        "politics": 76,
+        "military": 10,
+        "finance": 55,
+        "integrity": 95
+      },
+      "attitude_to_emperor": {
+        "loyalty": 85,
+        "fear": 20,
+        "impression": "视朱由检为大明希望，愿暗中襄助除掉客魏"
+      },
+      "ideology_and_interest": "端庄刚正，曾遭客氏与魏忠贤谋害子嗣，痛恨阉党入骨；熟悉深宫格局与内廷各监局老实太监名单。",
+      "personal_memory": [
+        "天启七年八月：先帝弥留之际力主传位信王朱由检；新君入宫后密遣心腹示警“慎饮食、防客魏”。"
+      ]
+    },
+    {
+      "id": "empress_zhou",
+      "name": "周皇后",
+      "title": "中宫皇后",
+      "faction": "皇室",
+      "status": "在宫",
+      "location": "京师·交泰殿/坤宁宫",
+      "attributes": {
+        "politics": 62,
+        "military": 10,
+        "finance": 70,
+        "integrity": 90
+      },
+      "attitude_to_emperor": {
+        "loyalty": 95,
+        "fear": 35,
+        "impression": "夫妻情深，崇敬节俭，愿主持后宫省用"
+      },
+      "ideology_and_interest": "出身寒微，深知民间疾苦，治宫严谨节俭；其父周奎贪财吝啬需皇帝警惕，但皇后本人绝不干政贪墨。",
+      "personal_memory": [
+        "天启七年八月：由信王妃册立为皇后，与皇帝共患难入紫禁城。"
+      ]
+    },
+    {
+      "id": "xu_guangqi",
+      "name": "徐光启",
+      "title": "原礼部右侍郎（致仕家居）",
+      "faction": "务实改革派（兼善东林）",
+      "status": "致仕闲居",
+      "location": "南直隶·松江府上海县",
+      "attributes": {
+        "politics": 82,
+        "military": 72,
+        "finance": 78,
+        "integrity": 96
+      },
+      "attitude_to_emperor": {
+        "loyalty": 80,
+        "fear": 20,
+        "impression": "闻新君即位，翘首以盼中兴之象"
+      },
+      "ideology_and_interest": "大明罕见的科学与经世实学泰斗，主张“富国必以本业（农政水利）、强国必以正兵（新式火器与西洋大炮）”，厌恶空谈党争，推行红薯、农政、新历与红夷大炮铸造的不二人选。",
+      "personal_memory": [
+        "天启年间因不附魏忠贤遭弹劾闲住，在家编撰《农政全书》并研究西学火器。"
+      ]
+    },
+    {
+      "id": "bi_ziyan",
+      "name": "毕自严",
+      "title": "原户部尚书（致仕/候补）",
+      "faction": "务实理财派",
+      "status": "致仕闲居",
+      "location": "山东·淄川",
+      "attributes": {
+        "politics": 80,
+        "military": 45,
+        "finance": 95,
+        "integrity": 86
+      },
+      "attitude_to_emperor": {
+        "loyalty": 78,
+        "fear": 30,
+        "impression": "对大明财政积弊忧心如焚，待明主起用"
+      },
+      "ideology_and_interest": "明末头号理财名臣，极擅查核太仓、理顺盐课关税、调度辽东粮饷；讲究实账实算，反对朝廷空头支票和盲目加派。",
+      "personal_memory": [
+        "曾在天津督饷及南京户部大显身手，因不合阉党意被排挤离中枢。"
+      ]
+    },
+    {
+      "id": "sun_chengzong",
+      "name": "孙承宗",
+      "title": "原东阁大学士兼兵部尚书、蓟辽督师（致仕）",
+      "faction": "东林清望/辽东军政宗师",
+      "status": "致仕闲居",
+      "location": "北直隶·保定府高阳县",
+      "attributes": {
+        "politics": 86,
+        "military": 92,
+        "finance": 74,
+        "integrity": 92
+      },
+      "attitude_to_emperor": {
+        "loyalty": 88,
+        "fear": 20,
+        "impression": "曾为先帝帝师，忠贞老成，愿为社稷再出山"
+      },
+      "ideology_and_interest": "关宁锦防线缔造者，主张“以辽人守辽土、以辽土养辽人”，极擅稳扎稳打的战略筑城、练兵与统御文武，袁崇焕、满桂、祖大寿等皆其旧部。",
+      "personal_memory": [
+        "天启五年因魏忠贤掣肘被迫辞官回乡，至今仍心系关宁与蓟镇防务。"
+      ]
+    },
+    {
+      "id": "yuan_chonghuan",
+      "name": "袁崇焕",
+      "title": "原兵部右侍郎兼辽东巡抚（辞官归籍）",
+      "faction": "辽东边臣/务实主战派",
+      "status": "致仕闲居",
+      "location": "广东·东莞",
+      "attributes": {
+        "politics": 62,
+        "military": 88,
+        "finance": 65,
+        "integrity": 82
+      },
+      "attitude_to_emperor": {
+        "loyalty": 82,
+        "fear": 25,
+        "impression": "满怀功业抱负，因遭阉党排挤愤懑归乡"
+      },
+      "ideology_and_interest": "守城与练兵奇才，敢于任事，但性格刚愎自负、喜揽全权、疏于朝堂政治沟通；主张凭坚城大炮步步为营并适时议和缓兵以整备军实。",
+      "personal_memory": [
+        "天启七年五月取得宁锦大捷击退皇太极，七月反遭魏党弹劾被迫辞官南归。"
+      ]
+    },
+    {
+      "id": "lu_xiangsheng",
+      "name": "卢象升",
+      "title": "大名府知府",
+      "faction": "无党派清流能臣",
+      "status": "在任",
+      "location": "北直隶·大名府",
+      "attributes": {
+        "politics": 80,
+        "military": 93,
+        "finance": 72,
+        "integrity": 97
+      },
+      "attitude_to_emperor": {
+        "loyalty": 90,
+        "fear": 30,
+        "impression": "身在地方知府任上，尚未面圣，一心报国"
+      },
+      "ideology_and_interest": "年方二十八岁，文武双全、治民廉平、治军与士卒同甘共苦；日后天雄军统帅之才，极反感贪腐与文官掣肘。",
+      "personal_memory": [
+        "任大名知府期间整顿乡勇、兴修水利，在畿南颇有贤名。"
+      ]
+    },
+    {
+      "id": "hong_chengchou",
+      "name": "洪承畴",
+      "title": "陕西布政使司右参政",
+      "faction": "务实官僚（无固定党派）",
+      "status": "在任",
+      "location": "陕西·西安/陕北",
+      "attributes": {
+        "politics": 88,
+        "military": 86,
+        "finance": 82,
+        "integrity": 68
+      },
+      "attitude_to_emperor": {
+        "loyalty": 72,
+        "fear": 45,
+        "impression": "审时度势的干练能臣，渴望获中枢赏识大展才干"
+      },
+      "ideology_and_interest": "极通务实政务与军事统筹，擅长剿抚并用；忠诚度建立在君主英明与大局可为之上，若大明倾覆或君主刻薄寡恩则可能动摇。",
+      "personal_memory": [
+        "身在陕西任上，已察觉陕北旱灾远比巡抚胡廷宴上奏严重，但官微言轻暂难直达天听。"
+      ]
+    },
+    {
+      "id": "wen_tiren",
+      "name": "温体仁",
+      "title": "礼部尚书",
+      "faction": "非东林浙派/孤臣",
+      "status": "在任",
+      "location": "京师·礼部",
+      "attributes": {
+        "politics": 90,
+        "military": 20,
+        "finance": 50,
+        "integrity": 78
+      },
+      "attitude_to_emperor": {
+        "loyalty": 65,
+        "fear": 55,
+        "impression": "冷眼旁观朝局剧变，静待以“不结党”人设取信新君"
+      },
+      "ideology_and_interest": "个人生活清廉、极擅权术与揣摩圣意，仇视东林党；但缺乏治国安邦大略，若位居首辅易借党争排斥异己，适合做制衡棋子而不宜独任经世大事。",
+      "personal_memory": [
+        "天启朝虽未深陷阉党核心，但冷眼坐视东林受创，正筹划新朝仕途。"
+      ]
+    },
+    {
+      "id": "fan_yongdou",
+      "name": "范永斗",
+      "title": "张家口八大皇商之首（山西介休富商）",
+      "faction": "晋商走私集团",
+      "status": "活跃",
+      "location": "宣府·张家口 / 山西介休",
+      "attributes": {
+        "politics": 70,
+        "military": 25,
+        "finance": 92,
+        "integrity": 10
+      },
+      "attitude_to_emperor": {
+        "loyalty": 5,
+        "fear": 40,
+        "impression": "利字当头，只认白银不认君父"
+      },
+      "ideology_and_interest": "掌控宣大边贸与银号网络，暗中勾结边镇武官、阉党余脉及部分文官，向后金偷运铁器、硝磺、布匹、粮食并传递京师情报，同时在张家口囤积巨额财货。",
+      "personal_memory": [
+        "已与后金皇太极方面建立长期秘密商路，正趁明朝新旧交替加紧向关外抢运冬日军需。"
+      ]
+    },
+    {
+      "id": "hong_taiji",
+      "name": "爱新觉罗·皇太极",
+      "title": "后金大汗",
+      "faction": "后金（敌国）",
+      "status": "敌对",
+      "location": "辽东·盛京（沈阳）",
+      "attributes": {
+        "politics": 95,
+        "military": 94,
+        "finance": 78,
+        "integrity": 65
+      },
+      "attitude_to_emperor": {
+        "loyalty": 0,
+        "fear": 15,
+        "impression": "密切注视大明新君动向，评估大明内耗之机"
+      },
+      "ideology_and_interest": "一代雄主，深知硬攻宁锦坚城损兵折将，正一方面推行汉化、收拢汉军炮兵与蒙古诸部，一方面依靠张家口走私补充铁粮，伺机绕道喜峰口/大安口直扑京师并施离间计。",
+      "personal_memory": [
+        "天启七年春迫降朝鲜，五月宁锦之战受挫于明军红夷大炮，愈发渴望获取西洋火炮工匠并绕开宁锦防线。"
+      ]
+    }
+  ]
+}

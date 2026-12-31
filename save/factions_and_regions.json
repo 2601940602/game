@@ -1,0 +1,155 @@
+{
+  "schema_note": "朝堂派系、外部势力与重点行省/战区档案。仅记录公开/玩家可知态势与情报评级，未查明的幕后黑账保存在 gm_secrets.json。",
+  "factions": [
+    {
+      "id": "eunuch_party",
+      "name": "阉党（魏忠贤集团）",
+      "power": 82,
+      "attitude_to_emperor": "表面恭顺、内心惊疑试探",
+      "key_leaders": ["魏忠贤", "崔呈秀", "田尔耕", "客氏"],
+      "core_demands": "保住东厂/锦衣卫权柄、兵部及内廷控制力，阻挠新君清算天启旧案。"
+    },
+    {
+      "id": "donglin_party",
+      "name": "东林党及江南清流",
+      "power": 30,
+      "attitude_to_emperor": "殷切期待新君平反起复",
+      "key_leaders": ["钱谦益（在野）", "韩爌（致仕）", "钱龙锡（在野）"],
+      "core_demands": "诛杀客魏、平反杨涟左光斗等冤案、重掌内阁与六部；坚决维护江南士绅优免税赋与商业免税特权。"
+    },
+    {
+      "id": "pragmatic_reformers",
+      "name": "无党派务实能臣",
+      "power": 18,
+      "attitude_to_emperor": "忠于社稷、静待重用",
+      "key_leaders": ["徐光启", "毕自严", "孙承宗", "卢象升", "洪承畴"],
+      "core_demands": "少谈空洞党争，实干理财、整军、农政与火器自强。"
+    },
+    {
+      "id": "non_donglin_officials",
+      "name": "浙齐楚宣昆及中立官僚",
+      "power": 48,
+      "attitude_to_emperor": "观望自保、随风倒向",
+      "key_leaders": ["黄立极", "温体仁", "周延儒（在野）"],
+      "core_demands": "免遭东林党全面反攻清算，维持朝堂派系平衡并谋取高位。"
+    },
+    {
+      "id": "nobles_and_imperial_clan",
+      "name": "勋贵、外戚与宗室集团",
+      "power": 42,
+      "attitude_to_emperor": "依附皇权但贪利吝啬",
+      "key_leaders": ["张维贤（英国公）", "周奎（新外戚）", "各省藩王"],
+      "core_demands": "保留京营世职、免税庄田与巨额宗禄，极度抗拒捐输家财与核查京营空饷。"
+    },
+    {
+      "id": "jin_merchants",
+      "name": "晋商与宣大边贸财团",
+      "power": 45,
+      "attitude_to_emperor": "表面纳税办差、实则唯利是图",
+      "key_leaders": ["范永斗", "王登库"],
+      "core_demands": "维持张家口等边关特许商路与盐引专卖权，抵制朝廷严查走私与重设边贸审计。"
+    }
+  ],
+  "external_powers": [
+    {
+      "id": "later_jin",
+      "name": "后金（建州女真）",
+      "leader": "爱新觉罗·皇太极",
+      "threat_level": "致命",
+      "known_strength": "八旗精骑号称六至八万，刚迫降朝鲜，正收服蒙古部落，战略野心极大。",
+      "recent_movement": "宁锦败退后暂回盛京休整，同时加紧拉拢喀喇沁、科尔沁等蒙古部落。"
+    },
+    {
+      "id": "chahar_mongols",
+      "name": "察哈尔蒙古",
+      "leader": "林丹汗",
+      "threat_level": "可争取/潜在变数",
+      "known_strength": "漠南蒙古大汗，虽与周边诸部不睦，但与皇太极势同水火，常向明朝索要岁赏。",
+      "recent_movement": "受后金挤压西迁，若明朝妥善给赏结盟，可牵制后金侧翼；若断赏则恐倒向或劫掠宣大。"
+    },
+    {
+      "id": "zheng_pirates",
+      "name": "东南海商武装（十八芝）",
+      "leader": "郑芝龙",
+      "threat_level": "中高（可招抚转化）",
+      "known_strength": "拥战船数百艘、精壮数万，控制闽粤台湾海峡海贸航道。",
+      "recent_movement": "频频击败福建水师，但郑芝龙本人有受招安洗白、借官府名义垄断海贸之意。"
+    },
+    {
+      "id": "dutch_voc",
+      "name": "红毛夷（荷兰东印度公司）",
+      "leader": "台湾长官诺伊茨",
+      "threat_level": "中",
+      "known_strength": "西洋夹板巨舰与火炮精良，盘踞台湾大员热兰遮城。",
+      "recent_movement": "企图武力强迫明朝开放福建自由通商，与郑芝龙海上既有合作亦有冲突。"
+    }
+  ],
+  "regions": [
+    {
+      "id": "beizhili_capital",
+      "name": "京师与北直隶（含京营）",
+      "intelligence_reliability": "偏低",
+      "known_status": {
+        "military_nominal": "京营账面约11万人",
+        "arrears_months": 2,
+        "disaster_and_livelihood": "秋收平平，京师米价1.15两/石，流民渐增",
+        "public_order": "城内尚稳，但厂卫横行，人心惴惴"
+      }
+    },
+    {
+      "id": "liaodong_guanning",
+      "name": "辽东关宁锦防线",
+      "intelligence_reliability": "偏低",
+      "known_status": {
+        "military_nominal": "关宁军账面约10万人（核心精锐为辽东家丁）",
+        "arrears_months": 3,
+        "disaster_and_livelihood": "战区残破，全赖山海关陆运与登莱海运输粮",
+        "public_order": "将士疲敝，袁崇焕去职后军心浮动，督师王之臣威望不足"
+      }
+    },
+    {
+      "id": "jizhen_xuanda",
+      "name": "蓟镇与宣大防区（含张家口）",
+      "intelligence_reliability": "极低",
+      "known_status": {
+        "military_nominal": "蓟镇、宣府、大同账面合计约12万人",
+        "arrears_months": 5,
+        "disaster_and_livelihood": "边墙年久失修，张家口商贸表面繁荣",
+        "public_order": "暂无大战报，但边将与商贾往来密切，防务松懈"
+      }
+    },
+    {
+      "id": "shaanxi_northwest",
+      "name": "陕西与延绥三边",
+      "intelligence_reliability": "极低",
+      "known_status": {
+        "military_nominal": "延绥、固原、宁夏三边兵马账面约9万人",
+        "arrears_months": 8,
+        "disaster_and_livelihood": "巡抚胡廷宴奏称仅夏秋略旱、米价微涨，正照常催征辽饷",
+        "public_order": "巡抚称白水贼王二已散，地方大致平静（注：此报极存疑）"
+      }
+    },
+    {
+      "id": "jiangnan_south",
+      "name": "江南财税重地（南直隶、浙江）",
+      "intelligence_reliability": "偏低",
+      "known_status": {
+        "military_nominal": "卫所荒废，仅靠漕兵与少量标兵维系",
+        "arrears_months": 0,
+        "disaster_and_livelihood": "大明核心钱粮与丝绸棉布产区，商贸极盛但士绅隐田逃税严重",
+        "public_order": "民间与士林痛恨魏忠贤生祠与税监，暗涌反阉情绪"
+      }
+    },
+    {
+      "id": "fujian_coast",
+      "name": "福建与东南沿海",
+      "intelligence_reliability": "偏低",
+      "known_status": {
+        "military_nominal": "水师残破，难以敌郑芝龙海船",
+        "arrears_months": 4,
+        "disaster_and_livelihood": "海禁政策导致大量闽粤海民私通海盗求生",
+        "public_order": "沿海屡遭劫掠，官府束手无策"
+      }
+    }
+  ]
+}
