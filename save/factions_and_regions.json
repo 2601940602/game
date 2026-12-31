@@ -4,10 +4,10 @@
     {
       "id": "eunuch_party",
       "name": "阉党（魏忠贤集团）",
-      "power": 82,
-      "attitude_to_emperor": "表面恭顺、内心惊疑试探",
-      "key_leaders": ["魏忠贤", "崔呈秀", "田尔耕", "客氏"],
-      "core_demands": "保住东厂/锦衣卫权柄、兵部及内廷控制力，阻挠新君清算天启旧案。"
+      "power": 45,
+      "attitude_to_emperor": "土崩瓦解，人人自危",
+      "key_leaders": ["魏忠贤（待罪）", "崔呈秀（锁闭）", "田尔耕（受制）"],
+      "core_demands": "求生，求不被诛九族。"
     },
     {
       "id": "donglin_party",
@@ -44,10 +44,10 @@
     {
       "id": "jin_merchants",
       "name": "晋商与宣大边贸财团",
-      "power": 45,
-      "attitude_to_emperor": "表面纳税办差、实则唯利是图",
-      "key_leaders": ["范永斗", "王登库"],
-      "core_demands": "维持张家口等边关特许商路与盐引专卖权，抵制朝廷严查走私与重设边贸审计。"
+      "power": 15,
+      "attitude_to_emperor": "极度恐惧，濒临崩溃",
+      "key_leaders": ["范永斗（被捕）", "王登库（外逃中）"],
+      "core_demands": "求生，试图转移剩余隐秘资产。"
     }
   ],
   "external_powers": [

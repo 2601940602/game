@@ -2,42 +2,42 @@
   "meta": {
     "game_title": "大明崇祯：挽天倾",
     "framework_version": "1.0.0",
-    "turn": 0,
+    "turn": 15,
     "mode": "crisis_realtime",
     "time_unit": "日",
-    "last_updated_summary": "初始开局：天启七年八月二十四日，信王朱由检即皇帝位于皇极殿，初掌大宝。"
+    "last_updated_summary": "第十五回合：大明军事学院开启阶层融合，校长佩剑直指九边。起复废除匠户制度试点，迈出户籍改革首步。蒙古马市外交破局，蓟辽游击战术定调。户部正式推行复式记账法。"
   },
   "date": {
     "era_name": "天启",
     "year": 7,
-    "month": 8,
-    "day": 24,
-    "gregorian": "1627-10-02",
-    "season": "仲秋",
-    "weather": "京师秋寒微霜，北风萧瑟"
+    "month": 10,
+    "day": 5,
+    "gregorian": "1627-11-12",
+    "season": "初冬",
+    "weather": "晴寒，积雪未消，京师商道繁忙"
   },
   "emperor": {
     "name": "朱由检",
     "era_planned": "崇祯",
     "age": 17,
-    "energy": 85,
-    "authority": 32,
-    "prestige": 55,
-    "health": "康健，初入大内警觉未安寝",
-    "location": "紫禁城·乾清宫西暖阁",
-    "personal_guards": "仅信王府旧随侍王承恩等数人贴身，宫禁宿卫仍受魏党掣肘"
+    "energy": 80,
+    "authority": 95,
+    "prestige": 100,
+    "health": "神完气足，校长威仪渐重",
+    "location": "紫禁城·平台（接见毕自严与各部尚书）",
+    "personal_guards": "王承恩领亲军守御，卢象升携首批平民士官面圣"
   },
   "treasury_visible": {
-    "taicang_silver_wan": 38.5,
-    "taicang_reliability": "极低",
-    "neitang_silver_wan": 112.0,
-    "neitang_reliability": "偏低",
+    "taicang_silver_wan": 210.0,
+    "taicang_reliability": "高",
+    "neitang_silver_wan": 75.0,
+    "neitang_reliability": "高",
     "annual_revenue_nominal_wan": 440.0,
     "annual_expenditure_nominal_wan": 620.0,
-    "military_arrears_visible_wan": 260.0,
+    "military_arrears_visible_wan": 40.0,
     "capital_rice_price_tael": 1.15,
-    "shaanxi_rice_price_tael": 2.1,
-    "notes": "太仓账目由户部与阉党官员经手，尚未经新君亲信核查；内帑仅初步清点大库。"
+    "shaanxi_rice_price_tael": 1.9,
+    "notes": "晋商没产变现进入高潮，太仓实银突破两百万大关。首笔‘马市特许费’预缴入账。启动匠户改革安置金。"
   },
   "empire_indicators": {
     "stability": 44,
